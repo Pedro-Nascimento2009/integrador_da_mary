@@ -1,0 +1,451 @@
+/* Base visual e ajustes gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.6;
+}
+
+/* Destaque para quem navega pelo teclado */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
+}
+
+/* Atalho para pular o menu */
+.pularNavegacao {
+    position: absolute;
+    left: -9999px;
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 12px 20px;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+.pularNavegacao:focus {
+    left: 16px;
+    top: 16px;
+}
+
+/* Cabeçalho e navegação */
+.cabecalhoPrincipal {
+    background-color: #0f172a;
+    color: #ffffff;
+    border-bottom: 4px solid #2563eb;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.containerCabecalho {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.marcaLoja {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nomeMarca {
+    color: #93c5fd;
+    letter-spacing: 0.5px;
+}
+
+.listaMenu {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.linkMenu {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.linkMenu:hover {
+    background-color: #1e293b;
+    color: #93c5fd;
+}
+
+/* Mostra qual página está aberta */
+.linkAtivo {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.linkAtivo:hover {
+    background-color: #1e40af;
+    color: #ffffff;
+}
+
+.botaoCarrinho {
+    background-color: #1e293b;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: 1px solid #475569;
+    font-weight: 600;
+}
+
+.botaoCarrinho:hover {
+    border-color: #2563eb;
+}
+
+/* Destaque da página inicial */
+.bannerDestaque {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #ffffff;
+    padding: 72px 24px;
+    text-align: center;
+}
+
+.conteudoBanner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.etiquetaDestaque {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+}
+
+.tituloPrincipal {
+    font-size: 2.5rem;
+    margin: 20px 0 16px;
+    line-height: 1.2;
+}
+
+.descricaoBanner {
+    font-size: 1.125rem;
+    color: #cbd5e1;
+    margin-bottom: 32px;
+}
+
+.botaoPrimario {
+    display: inline-block;
+    background-color: #1d4ed8;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 14px 28px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.botaoPrimario:hover {
+    background-color: #1e40af;
+}
+
+/* Seções e categorias */
+.secaoCategorias,
+.secaoDestaques,
+.secaoCatalogo,
+.paginaInterna {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+.tituloSecao,
+.tituloCategoriaCatalogo {
+    font-size: 1.875rem;
+    color: #0f172a;
+    margin-bottom: 28px;
+    border-left: 6px solid #2563eb;
+    padding-left: 14px;
+}
+
+.gradeCategorias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.cartaoCategoria {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.iconeCategoria {
+    font-size: 2.25rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.cartaoCategoria h3 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+}
+
+.linkSecundario {
+    display: inline-block;
+    margin-top: 16px;
+    color: #1d4ed8;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.linkSecundario:hover {
+    text-decoration: underline;
+}
+
+/* Catálogo de produtos */
+.cabecalhoPagina {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 36px 24px 16px;
+}
+
+.migalhasPao {
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+.migalhasPao a {
+    color: #1d4ed8;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.filtrosCategoria {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.botaoFiltro {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.botaoFiltro:hover {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.gradeProdutos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.cartaoProduto {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cartaoProduto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.1);
+}
+
+.imagemProduto {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.categoriaTag {
+    align-self: flex-start;
+    background-color: #e2e8f0;
+    color: #1e293b;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.nomeProduto {
+    font-size: 1.1rem;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.descricaoCurta {
+    font-size: 0.9rem;
+    color: #334155;
+    margin-bottom: 14px;
+}
+
+.precoProduto {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 14px;
+}
+
+.botaoComprar {
+    display: block;
+    text-align: center;
+    background-color: #0b1220;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.botaoComprar:hover {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+/* Formulários e páginas internas */
+.conteudoInstitucional,
+.secaoFormulario {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.blocoTexto {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    margin-bottom: 24px;
+}
+
+.blocoTexto h2 {
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+.blocoTexto p {
+    font-size: 1.125rem;
+}
+
+.formularioContato {
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.rotuloCampo {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.entradaTexto {
+    padding: 12px;
+    border: 1px solid #64748b;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+/* Rodapé */
+.rodapePrincipal {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    margin-top: 48px;
+    border-top: 4px solid #2563eb;
+}
+
+.containerRodape {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 32px;
+}
+
+.colunaRodape h3,
+.colunaRodape h4 {
+    color: #93c5fd;
+    margin-bottom: 12px;
+}
+
+.listaRodape {
+    list-style: none;
+}
+
+.listaRodape li {
+    margin-bottom: 8px;
+}
+
+.listaRodape a {
+    color: #e2e8f0;
+    text-decoration: none;
+}
+
+.listaRodape a:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+.barraCopyright {
+    background-color: #020617;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.875rem;
+    color: #cbd5e1;
+}

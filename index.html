@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ferramentaria do Pedro | Projeto Integrador LIMA I</title>
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+    <body>
+        <!-- Atalho para ir direto ao conteúdo usando o teclado -->
+        <a href="#conteudoPrincipal" class="pularNavegacao">
+            Ir para o conteúdo principal
+        </a>
+
+        <!-- Cabeçalho e menu principal -->
+        <header class="cabecalhoPrincipal">
+            <section class="containerCabecalho">
+                <a href="index.html" class="marcaLoja" aria-label="Ferramentaria do Pedro - Página inicial">
+                    <strong class="nomeMarca">Ferramentaria do Pedro</strong>
+                </a>
+
+                <nav class="menuPrincipal" aria-label="Navegação Principal">
+                    <ul class="listaMenu">
+                        <li class="itemMenu">
+                            <a href="index.html" class="linkMenu linkAtivo" aria-current="page">
+                                Início
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="produtos.html" class="linkMenu">
+                                Produtos (20+)
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="sobre.html" class="linkMenu">
+                                Sobre Nós
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="contato.html" class="linkMenu">
+                                Fale Conosco
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <aside class="areaCarrinho" aria-label="Resumo do Carrinho">
+                    <a href="produtos.html" class="botaoCarrinho">
+                        Carrinho (0)
+                    </a>
+                </aside>
+            </section>
+        </header>
+
+        <!-- Conteúdo da página inicial -->
+        <main id="conteudoPrincipal">
+            <!-- Destaque da loja -->
+            <section class="bannerDestaque" aria-labelledby="tituloBanner">
+                <article class="conteudoBanner">
+                    <span class="etiquetaDestaque">
+                        Projeto Integrador • LIMA I
+                    </span>
+                    <h1 id="tituloBanner" class="tituloPrincipal">
+                        Ferramentas para o dia a dia
+                    </h1>
+                    <p class="descricaoBanner">
+                        Ferramentas elétricas, manuais e itens de medição para a oficina, o trabalho e os projetos de casa.
+                    </p>
+                    <a href="produtos.html" class="botaoPrimario">
+                        Ver todos os produtos
+                    </a>
+                </article>
+            </section>
+
+            <!-- Categorias da loja -->
+            <section class="secaoCategorias" aria-labelledby="tituloCategorias">
+                <h2 id="tituloCategorias" class="tituloSecao">
+                    Escolha uma categoria
+                </h2>
+
+                <section class="gradeCategorias">
+                    <article class="cartaoCategoria">
+                        <h3>Ferramentas Elétricas</h3>
+                        <p>
+                            Furadeiras, aparafusadoras, serras e rebarbadoras de alto rendimento.
+                        </p>
+                        <a href="produtos.html#eletricas" class="linkSecundario">
+                            Ver Elétricas
+                        </a>
+                    </article>
+
+                    <article class="cartaoCategoria">
+                        <h3>Ferramentas Manuais</h3>
+                        <p>
+                            Jogos de chaves, alicates isolados, martelos e roquetes em aço cromo vanádio.
+                        </p>
+                        <a href="produtos.html#manuais" class="linkSecundario">
+                            Ver Manuais
+                        </a>
+                    </article>
+
+                    <article class="cartaoCategoria">
+                        <h3>Medição e Segurança</h3>
+                        <p>
+                            Fitas métricas a laser, níveis, paquímetros digitais e equipamentos de proteção.
+                        </p>
+                        <a href="produtos.html#medicao" class="linkSecundario">
+                            Ver Medição
+                        </a>
+                    </article>
+                </section>
+            </section>
+
+            <!-- Alguns produtos em destaque -->
+            <section class="secaoDestaques" aria-labelledby="tituloDestaques">
+                <h2 id="tituloDestaques" class="tituloSecao">
+                    Mais Vendidos da Semana
+                </h2>
+
+                <section class="gradeProdutos">
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Furadeira.webp" alt="Furadeira de Impacto Profissional 750W azul e preta" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">Furadeira de Impacto 750W</h3>
+                        <p class="precoProduto">R$ 389,90</p>
+                        <a href="produtos.html" class="botaoComprar">
+                            Ver Detalhes
+                        </a>
+                    </article>
+
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Kit_Ferramentas.webp" alt="Mala com Jogo de Ferramentas de 110 Peças em Aço Cromo Vanádio" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">Jogo de Ferramentas 110 Peças</h3>
+                        <p class="precoProduto">R$ 459,00</p>
+                        <a href="produtos.html" class="botaoComprar">
+                            Ver Detalhes
+                        </a>
+                    </article>
+
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Trena_digital.jpg" alt="Fita Métrica Digital a Laser com alcance de 50 metros" class="imagemProduto" />
+                        <span class="categoriaTag">Medição</span>
+                        <h3 class="nomeProduto">Trena Digital a Laser 50m</h3>
+                        <p class="precoProduto">R$ 249,90</p>
+                        <a href="produtos.html" class="botaoComprar">
+                            Ver Detalhes
+                        </a>
+                    </article>
+                </section>
+            </section>
+        </main>
+
+        <!-- Informações da loja e do projeto -->
+        <footer class="rodapePrincipal">
+            <section class="containerRodape">
+                <article class="colunaRodape">
+                    <h3>Ferramentaria do Pedro</h3>
+                    <p>Projeto Integrador LIMA I - SENAI</p>
+                    <p>Conformidade WCAG Nível AA e 10 Leis de Nielsen.</p>
+                </article>
+
+                <article class="colunaRodape">
+                    <h4>Mapa do Site</h4>
+                    <ul class="listaRodape">
+                        <li>
+                            <a href="index.html">
+                                Início
+                            </a>
+                        </li>
+                        <li>
+                            <a href="produtos.html">
+                                Catálogo (20 Produtos)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="sobre.html">
+                                Sobre Nós
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contato.html">
+                                Fale Conosco
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="colunaRodape">
+                    <h4>Atendimento</h4>
+                    <p>Seg a Sex: 08h às 18h</p>
+                    <p>contato@ferramentariadopedro.com.br</p>
+                </article>
+            </section>
+
+            <section class="barraCopyright">
+                <p>© 2026 Ferramentaria do Pedro - Projeto Integrador</p>
+            </section>
+        </footer>
+    </body>
+</html>

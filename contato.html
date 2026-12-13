@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contato | Ferramentaria do Pedro</title>
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+    <body>
+        <!-- Atalho para ir direto ao conteúdo usando o teclado -->
+        <a href="#conteudoPrincipal" class="pularNavegacao">
+            Ir para o conteúdo principal
+        </a>
+
+        <!-- Cabeçalho e menu principal -->
+        <header class="cabecalhoPrincipal">
+            <section class="containerCabecalho">
+                <a href="index.html" class="marcaLoja" aria-label="Ferramentaria do Pedro - Página inicial">
+                    <strong class="nomeMarca">Ferramentaria do Pedro</strong>
+                </a>
+
+                <nav class="menuPrincipal" aria-label="Navegação Principal">
+                    <ul class="listaMenu">
+                        <li class="itemMenu">
+                            <a href="index.html" class="linkMenu">
+                                Início
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="produtos.html" class="linkMenu">
+                                Produtos (20+)
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="sobre.html" class="linkMenu">
+                                Sobre Nós
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="contato.html" class="linkMenu linkAtivo" aria-current="page">
+                                Fale Conosco
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <aside class="areaCarrinho" aria-label="Resumo do Carrinho">
+                    <a href="produtos.html" class="botaoCarrinho">
+                        Carrinho (0)
+                    </a>
+                </aside>
+            </section>
+        </header>
+
+        <!-- Formulário de contato -->
+        <main id="conteudoPrincipal" class="paginaInterna">
+            <section class="cabecalhoPagina">
+                <nav aria-label="Caminho de navegação" class="migalhasPao">
+                    <a href="index.html">
+                            Início
+                        </a> / <span>Fale Conosco</span>
+                </nav>
+                <h1>Fale com a gente</h1>
+                <p>Preencha o formulário para tirar uma dúvida ou pedir um orçamento.</p>
+            </section>
+
+            <section class="secaoFormulario">
+                <form action="#" method="get" class="formularioContato">
+                    <label for="campoNome" class="rotuloCampo">Seu nome *</label>
+                    <input type="text" id="campoNome" name="nome" required placeholder="Ex.: Pedro da Silva" class="entradaTexto" />
+
+                    <label for="campoEmail" class="rotuloCampo">Seu e-mail *</label>
+                    <input type="email" id="campoEmail" name="email" required placeholder="nome@exemplo.com" class="entradaTexto" />
+
+                    <label for="campoAssunto" class="rotuloCampo">Sobre o que você quer falar?</label>
+                    <select id="campoAssunto" name="assunto" class="entradaTexto">
+                        <option value="duvida">Dúvida sobre Ferramenta</option>
+                        <option value="orcamento">Orçamento de Compra</option>
+                        <option value="garantia">Suporte e Garantia</option>
+                    </select>
+
+                    <label for="campoMensagem" class="rotuloCampo">Mensagem *</label>
+                    <textarea id="campoMensagem" name="mensagem" rows="5" required placeholder="Escreva sua dúvida ou pedido..." class="entradaTexto"></textarea>
+
+                    <button type="submit" class="botaoPrimario">
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <!-- Informações da loja e do projeto -->
+        <footer class="rodapePrincipal">
+            <section class="containerRodape">
+                <article class="colunaRodape">
+                    <h3>Ferramentaria do Pedro</h3>
+                    <p>Projeto Integrador LIMA I - SENAI</p>
+                </article>
+
+                <article class="colunaRodape">
+                    <h4>Mapa do Site</h4>
+                    <ul class="listaRodape">
+                        <li>
+                            <a href="index.html">
+                                Início
+                            </a>
+                        </li>
+                        <li>
+                            <a href="produtos.html">
+                                Catálogo (20 Produtos)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="sobre.html">
+                                Sobre Nós
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contato.html">
+                                Fale Conosco
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="barraCopyright">
+                <p>© 2026 Ferramentaria do Pedro - Projeto Integrador</p>
+            </section>
+        </footer>
+    </body>
+</html>

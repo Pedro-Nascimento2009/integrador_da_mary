@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Produtos | Ferramentaria do Pedro</title>
+        <link rel="stylesheet" href="assets/css/style.css" />
+    </head>
+    <body>
+        <!-- Atalho para ir direto ao conteúdo usando o teclado -->
+        <a href="#conteudoPrincipal" class="pularNavegacao">
+            Ir para o conteúdo principal
+        </a>
+
+        <!-- Cabeçalho e menu principal -->
+        <header class="cabecalhoPrincipal">
+            <section class="containerCabecalho">
+                <a href="index.html" class="marcaLoja" aria-label="Ferramentaria do Pedro - Página inicial">
+                    <strong class="nomeMarca">Ferramentaria do Pedro</strong>
+                </a>
+
+                <nav class="menuPrincipal" aria-label="Navegação Principal">
+                    <ul class="listaMenu">
+                        <li class="itemMenu">
+                            <a href="index.html" class="linkMenu">
+                                Início
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="produtos.html" class="linkMenu linkAtivo" aria-current="page">
+                                Produtos (20+)
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="sobre.html" class="linkMenu">
+                                Sobre Nós
+                            </a>
+                        </li>
+                        <li class="itemMenu">
+                            <a href="contato.html" class="linkMenu">
+                                Fale Conosco
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <aside class="areaCarrinho" aria-label="Resumo do Carrinho">
+                    <a href="#eletricas" class="botaoCarrinho">
+                        Carrinho (0)
+                    </a>
+                </aside>
+            </section>
+        </header>
+
+        <!-- Catálogo da loja -->
+        <main id="conteudoPrincipal">
+            <!-- Título e atalhos das categorias -->
+            <section class="cabecalhoPagina">
+                <nav aria-label="Caminho de navegação" class="migalhasPao">
+                    <a href="index.html">
+                            Início
+                        </a> / <span>Catálogo de Produtos</span>
+                </nav>
+                <h1>Ferramentas para todo tipo de trabalho</h1>
+                <p>Confira os 20 produtos separados por categoria.</p>
+
+                <nav class="filtrosCategoria" aria-label="Filtrar por categoria">
+                    <a href="#eletricas" class="botaoFiltro">
+                            Elétricas (7)
+                        </a>
+                    <a href="#manuais" class="botaoFiltro">
+                            Manuais (7)
+                        </a>
+                    <a href="#medicao" class="botaoFiltro">
+                            Medição & Segurança (6)
+                        </a>
+                </nav>
+            </section>
+
+            <!-- Ferramentas elétricas: 7 produtos -->
+            <section id="eletricas" class="secaoCatalogo" aria-labelledby="tituloEletricas">
+                <h2 id="tituloEletricas" class="tituloCategoriaCatalogo">
+                    Ferramentas Elétricas
+                </h2>
+
+                <section class="gradeProdutos">
+                    <!-- Produto 1: furadeira -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Furadeira.webp" alt="Furadeira de Impacto Profissional 750W" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">01. Furadeira de Impacto 750W</h3>
+                        <p class="descricaoCurta">Mandril de 1/2 polegada, velocidade ajustável e rotação reversível.</p>
+                        <p class="precoProduto">R$ 389,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 2: parafusadeira -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Parafusadeira.jpg" alt="Parafusadeira a Bateria 20V Lithium" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">02. Parafusadeira sem Fio 20V</h3>
+                        <p class="descricaoCurta">Vem com bateria de lítio, luz LED e maleta para guardar.</p>
+                        <p class="precoProduto">R$ 429,00</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 3: esmerilhadeira -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Esmerilhadeira.webp" alt="Esmerilhadeira Angular 850W 4.1/2 polegadas" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">03. Esmerilhadeira Angular 850W</h3>
+                        <p class="descricaoCurta">Usa disco de 115 mm e tem empunhadura auxiliar para firmar o corte.</p>
+                        <p class="precoProduto">R$ 319,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 4: serra tico-tico -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Tico_Tico.webp" alt="Serra Tico-Tico 600W com corte angular" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">04. Serra Tico-Tico 600W</h3>
+                        <p class="descricaoCurta">A base inclina até 45 graus para facilitar cortes em madeira.</p>
+                        <p class="precoProduto">R$ 279,50</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 5: serra circular -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Serra_Circular.jpg" alt="Serra Circular Elétrica 1400W" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">05. Serra Circular 1400W 7.1/4"</h3>
+                        <p class="descricaoCurta">Já vem com disco de vídea de 24 dentes e guia paralela.</p>
+                        <p class="precoProduto">R$ 549,00</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 6: martelete -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Martelete.jpg" alt="Martelete Perfurador Rompedor SDS Plus" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">06. Martelete Perfurador 800W</h3>
+                        <p class="descricaoCurta">Tem encaixe SDS-Plus e três funções: perfurar, impactar e romper.</p>
+                        <p class="precoProduto">R$ 689,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 7: lixadeira -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Lixadeira.jpg" alt="Lixadeira Orbital 250W com coletor de pó" class="imagemProduto" />
+                        <span class="categoriaTag">Elétricas</span>
+                        <h3 class="nomeProduto">07. Lixadeira Orbital 250W</h3>
+                        <p class="descricaoCurta">O coletor integrado ajuda a juntar o pó durante o acabamento.</p>
+                        <p class="precoProduto">R$ 219,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+                </section>
+            </section>
+
+            <!-- Ferramentas manuais: 7 produtos -->
+            <section id="manuais" class="secaoCatalogo" aria-labelledby="tituloManuais">
+                <h2 id="tituloManuais" class="tituloCategoriaCatalogo">
+                    Ferramentas Manuais
+                </h2>
+
+                <section class="gradeProdutos">
+                    <!-- Produto 8: maleta -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Kit_Ferramentas.webp" alt="Maleta completa com 110 ferramentas em aço cromo vanádio" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">08. Maleta de Ferramentas 110 Peças</h3>
+                        <p class="descricaoCurta">Kit em aço cromo vanádio, com catracas reversíveis e vários bits.</p>
+                        <p class="precoProduto">R$ 459,00</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 9: chaves combinadas -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Jogo_de_Chaves.webp" alt="Jogo de Chaves Combinadas 6 a 22mm" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">09. Jogo Chaves Combinadas 12 Pçs</h3>
+                        <p class="descricaoCurta">Inclui medidas de 6 a 22 mm e um suporte para deixar tudo organizado.</p>
+                        <p class="precoProduto">R$ 139,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 10: alicates -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Kit_alicates.jpg" alt="Kit com 3 Alicates Isolados 1000V" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">10. Kit 3 Alicates Isolados 1000V</h3>
+                        <p class="descricaoCurta">São três modelos: universal, corte diagonal e bico meia-cana.</p>
+                        <p class="precoProduto">R$ 159,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 11: martelo -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Martelo.webp" alt="Martelo Unha 27mm com cabo de fibra de vidro" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">11. Martelo Unha Fibra 27mm</h3>
+                        <p class="descricaoCurta">O cabo emborrachado ajuda a segurar melhor e reduz o impacto na mão.</p>
+                        <p class="precoProduto">R$ 54,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 12: chave inglesa -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Chave_inglesa.jpg" alt="Chave Inglesa Ajustável de 12 polegadas" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">12. Chave Inglesa Ajustável 12"</h3>
+                        <p class="descricaoCurta">Chave ajustável de 12 polegadas para apertar e afrouxar porcas e tubos de diferentes tamanhos.</p>
+                        <p class="precoProduto">R$ 89,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 13: chaves de fenda -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Chaves_Phillips.jpg" alt="Jogo 8 Chaves Fenda e Philips Ponta Imantada" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">13. Jogo 8 Chaves Ponta Imantada</h3>
+                        <p class="descricaoCurta">Jogo com pontas fenda e Phillips, feito em aço S2 resistente.</p>
+                        <p class="precoProduto">R$ 74,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 14: serrote -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Serrote.jpg" alt="Serrote profissional de 20 polegadas" class="imagemProduto" />
+                        <span class="categoriaTag">Manuais</span>
+                        <h3 class="nomeProduto">14. Serrote Profissional 20"</h3>
+                        <p class="descricaoCurta">Serrote profissional de 20 polegadas para cortes precisos em madeira com maior estabilidade.</p>
+                        <p class="precoProduto">R$ 62,00</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+                </section>
+            </section>
+
+            <!-- Medição e segurança: 6 produtos -->
+            <section id="medicao" class="secaoCatalogo" aria-labelledby="tituloMedicao">
+                <h2 id="tituloMedicao" class="tituloCategoriaCatalogo">
+                    Medição e Segurança
+                </h2>
+
+                <section class="gradeProdutos">
+                    <!-- Produto 15: trena laser -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Trena_digital.jpg" alt="Trena Digital a Laser 50 metros" class="imagemProduto" />
+                        <span class="categoriaTag">Medição</span>
+                        <h3 class="nomeProduto">15. Trena Digital a Laser 50m</h3>
+                        <p class="descricaoCurta">Mede até 50 m e calcula área e volume; também tem nível digital.</p>
+                        <p class="precoProduto">R$ 249,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 16: paquímetro -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Paquimetro_digital.webp" alt="Paquímetro Digital 150mm em aço inox" class="imagemProduto" />
+                        <span class="categoriaTag">Medição</span>
+                        <h3 class="nomeProduto">16. Paquímetro Digital Inox 150mm</h3>
+                        <p class="descricaoCurta">Mostra as medidas no visor LCD, com precisão de 0,01 mm.</p>
+                        <p class="precoProduto">R$ 145,00</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 17: nível laser -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Nível_a_laser.jpg" alt="Nível a Laser Autonivelante Linhas Cruzadas" class="imagemProduto" />
+                        <span class="categoriaTag">Medição</span>
+                        <h3 class="nomeProduto">17. Nível a Laser Autonivelante</h3>
+                        <p class="descricaoCurta">Projeta linhas verdes cruzadas e acompanha suporte para posicionar.</p>
+                        <p class="precoProduto">R$ 359,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 18: multímetro -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Multimetro.jpg" alt="Multímetro Digital True RMS com capacímetro" class="imagemProduto" />
+                        <span class="categoriaTag">Medição</span>
+                        <h3 class="nomeProduto">18. Multímetro Digital True RMS</h3>
+                        <p class="descricaoCurta">Confere tensão AC/DC, corrente, resistência e continuidade.</p>
+                        <p class="precoProduto">R$ 179,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 19: capacete -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Capacete.jpg" alt="Capacete de Segurança Classe B com jugular" class="imagemProduto" />
+                        <span class="categoriaTag">Segurança</span>
+                        <h3 class="nomeProduto">19. Capacete de Segurança Classe B</h3>
+                        <p class="descricaoCurta">Ajuste por catraca e certificação CA para uso profissional.</p>
+                        <p class="precoProduto">R$ 49,90</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+
+                    <!-- Produto 20: caixa de ferramentas -->
+                    <article class="cartaoProduto">
+                        <img src="assets/imgs/Caixa_de_feramentas.jpg" alt="Caixa Sanfonada Metálica 5 Gavetas" class="imagemProduto" />
+                        <span class="categoriaTag">Organização</span>
+                        <h3 class="nomeProduto">20. Caixa Sanfonada 5 Gavetas</h3>
+                        <p class="descricaoCurta">Tem cinco gavetas, chapa de aço reforçada e pintura eletrostática.</p>
+                        <p class="precoProduto">R$ 189,00</p>
+                        <a href="contato.html" class="botaoComprar">
+                            Adicionar ao Carrinho
+                        </a>
+                    </article>
+                </section>
+            </section>
+        </main>
+
+        <!-- Informações da loja e do projeto -->
+        <footer class="rodapePrincipal">
+            <section class="containerRodape">
+                <article class="colunaRodape">
+                    <h3>Ferramentaria do Pedro</h3>
+                    <p>Projeto Integrador LIMA I - SENAI</p>
+                    <p>Conformidade WCAG Nível AA & 10 Leis de Nielsen.</p>
+                </article>
+
+                <article class="colunaRodape">
+                    <h4>Mapa do Site</h4>
+                    <ul class="listaRodape">
+                        <li>
+                            <a href="index.html">
+                                Início
+                            </a>
+                        </li>
+                        <li>
+                            <a href="produtos.html">
+                                Catálogo (20 Produtos)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="sobre.html">
+                                Sobre Nós
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contato.html">
+                                Fale Conosco
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="colunaRodape">
+                    <h4>Atendimento</h4>
+                    <p>Seg a Sex: 08h às 18h</p>
+                    <p>contato@ferramentariadopedro.com.br</p>
+                </article>
+            </section>
+
+            <section class="barraCopyright">
+                <p>© 2026 Ferramentaria do Pedro - Projeto Integrador</p>
+            </section>
+        </footer>
+    </body>
+</html>
